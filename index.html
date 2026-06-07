@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Ports & Security Tools Reference</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            margin: 0;
+            padding: 30px;
+        }
+        .wrapper {
+            max-width: 800px;
+            margin: auto;
+        }
+        h1 {
+            color: #22c55e;
+            border-bottom: 2px solid #1e293b;
+            padding-bottom: 10px;
+        }
+        .intro {
+            color: #94a3b8;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+        .section-box {
+            background-color: #1e293b;
+            padding: 20px;
+            border-radius: 6px;
+            margin-bottom: 25px;
+            border-left: 5px solid #22c55e;
+        }
+        h2 {
+            color: #38bdf8;
+            margin-top: 0;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .port-num {
+            background-color: #0f172a;
+            color: #f43f5e;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <h1>Project 2: Network Ports & Core Security Tools</h1>
+    <p class="intro">A foundational reference cheat-sheet for network traffic monitoring, port scanning, and active security analysis.</p>
+
+    <div class="section-box">
+        <h2>Common Ports to Memorize</h2>
+        <p>Knowing these common ports helps analysts immediately recognize irregular traffic during a packet inspection:</p>
+        <ul>
+            <li><span class="port-num">Port 22</span> - <strong>SSH (Secure Shell)</strong>: Used for secure remote server login traffic.</li>
+            <li><span class="port-num">Port 80</span> - <strong>HTTP</strong>: Unencrypted web browsing traffic (High Risk).</li>
+            <li><span class="port-num">Port 443</span> - <strong>HTTPS</strong>: Encrypted secure web traffic using TLS/SSL.</li>
+            <li><span class="port-num">Port 3389</span> - <strong>RDP</strong>: Remote Desktop Protocol (Frequently targeted by brute-force attacks).</li>
+        </ul>
+    </div>
+
+    <div class="section-box">
+        <h2>Essential Cybersecurity Tools</h2>
+        <ul>
+            <li><strong>Nmap:</strong> A network mapper utility used for discovering hosts, open ports, and mapping potential attack surfaces.</li>
+            <li><strong>Wireshark:</strong> A packet analyzer tool used to intercept, record, and deeply analyze live data running across a network.</li>
+            <li><strong>Metasploit:</strong> A comprehensive framework used by penetration testers to safely test and validate known system vulnerabilities.</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
